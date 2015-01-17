@@ -1,4 +1,4 @@
-The aircraft is a off the shelf Multiplex Fun Cub.
+The aircraft is an off the shelf Multiplex Fun Cub.
 
 Please refer to the multiplex Website for Details on the model.
 
@@ -20,4 +20,4 @@ Battery
 - 1800mAh 3S LiPo Battery
 - (900mah 2S Lipo Battery for Flight control power)
 
-Estimated flight time: 12 minutes
+Estimated flight time: approx. 12 minutes
