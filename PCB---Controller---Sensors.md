@@ -24,10 +24,10 @@ Sensors | Description | Interface
 - Sparkfun Open Log | Data Logger (Serial data on Micro SD Card logger) | Serial Data
 
 Links
-http://fritzing.org
-http://www.mikrocontroller.net/articles/AVR-GCC-Tutorial
-https://www.pololu.com/product/1268
-https://www.sparkfun.com/products/9721
-http://www.buildyourowndrone.co.uk/air-speed-sensor-kit-mpxv7002dp.html
-https://www.sparkfun.com/products/9530
-http://www.hobbyking.com/hobbyking/store/__54795__NEO_6M_GPS_Module_US_Warehouse_.html
+* http://fritzing.org
+* http://www.mikrocontroller.net/articles/AVR-GCC-Tutorial
+* https://www.pololu.com/product/1268
+* https://www.sparkfun.com/products/9721
+* http://www.buildyourowndrone.co.uk/air-speed-sensor-kit-mpxv7002dp.html
+* https://www.sparkfun.com/products/9530
+* http://www.hobbyking.com/hobbyking/store/__54795__NEO_6M_GPS_Module_US_Warehouse_.html
